@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamran Keshavarz</title>
+<meta name="description" content="Kamran Keshavarz - applied machine learning, control theory and LLM/RAG tools in Python.">
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#57534e;--card:#fff;--line:#e7e5e4;--accent:#0f766e}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--card:#292524;--line:#44403c;--accent:#5eead4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 20px 64px}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+h1{font-size:2rem;margin:0}
+h2{font-size:1.15rem;margin:40px 0 14px;color:var(--accent)}
+.role{color:var(--muted);margin:4px 0 0}
+button{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:6px 14px;font:inherit;cursor:pointer}
+button:hover{border-color:var(--accent)}
+a{color:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
+.tags{font-size:.8rem;color:var(--muted)}
+[data-lang="fa"]{display:none}
+html[lang="fa"] [data-lang="fa"]{display:revert}
+html[lang="fa"] [data-lang="en"]{display:none}
+footer{margin-top:48px;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div>
+<h1><span data-lang="en">Kamran Keshavarz</span><span data-lang="fa">کامران کشاورز</span></h1>
+<p class="role">
+<span data-lang="en">PhD researcher in Automation and Systems Engineering (UFSC, Brazil)</span>
+<span data-lang="fa">پژوهشگر دکتری مهندسی اتوماسیون و سیستم‌ها (UFSC، برزیل)</span>
+</p>
+</div>
+<button id="toggle" type="button" aria-label="Switch language">فارسی</button>
+</header>
+<p>
+<span data-lang="en">I build Python tools that put machine learning and control theory to work on real engineering problems, and I report the numbers honestly, including the unflattering ones.</span>
+<span data-lang="fa">من ابزارهای پایتونی می‌سازم که یادگیری ماشین و نظریه‌ی کنترل را روی مسائل واقعی مهندسی به کار می‌گیرند، و عددها را صادقانه گزارش می‌کنم، حتی آن‌هایی که خوشایند نیستند.</span>
+</p>
+<p>
+<span data-lang="en">Open to freelance projects and fully remote roles in Python, applied ML, LLM/RAG tools and scientific computing.</span>
+<span data-lang="fa">آماده‌ی پروژه‌های فریلنس و نقش‌های کاملاً دورکاری در پایتون، یادگیری ماشین کاربردی، ابزارهای LLM/RAG و محاسبات علمی.</span>
+</p>
+<div class="links">
+<a href="https://github.com/kmrn68">GitHub</a>
+<a href="mailto:kmrn.k68@gmail.com">kmrn.k68@gmail.com</a>
+</div>
+<h2><span data-lang="en">Projects</span><span data-lang="fa">پروژه‌ها</span></h2>
+<div class="grid">
+<div class="card">
+<h3><a href="https://github.com/kmrn68/Well3W">Well3W</a></h3>
+<p data-lang="en">Detects severe slugging and flow instability in offshore oil wells from real Petrobras sensor data. Evaluated leave-one-well-out (0.76 balanced accuracy on wells never seen), with a Streamlit dashboard.</p>
+<p data-lang="fa">تشخیص اسلاگینگ شدید و ناپایداری جریان در چاه‌های نفت دریایی از داده‌ی واقعی سنسورهای پتروبراس. ارزیابی به روش leave-one-well-out (دقت متوازن ۰٫۷۶ روی چاه‌هایی که مدل ندیده) و داشبورد Streamlit.</p>
+<div class="tags">Python · scikit-learn · Streamlit</div>
+</div>
+<div class="card">
+<h3><a href="https://github.com/kmrn68/EcoSortAI">EcoSortAI</a></h3>
+<p data-lang="en">Android app that classifies waste (cardboard, glass, metal, paper, plastic, trash) from the camera, fully on the device. About 0.86 accuracy on the TrashNet test set; it says "not sure" on busy scenes instead of guessing.</p>
+<p data-lang="fa">اپ اندروید برای دسته‌بندی زباله (مقوا، شیشه، فلز، کاغذ، پلاستیک، زباله‌ی معمولی) از دوربین، کاملاً روی خود دستگاه. دقت حدود ۰٫۸۶ روی مجموعه‌ی تست TrashNet؛ در صحنه‌های شلوغ به‌جای حدس زدن می‌گوید «مطمئن نیستم».</p>
+<div class="tags">Kotlin · Jetpack Compose · TensorFlow Lite</div>
+</div>
+<div class="card">
+<h3><a href="https://github.com/kmrn68/PaperNestAI">PaperNest AI</a></h3>
+<p data-lang="en">Ask questions about your own research papers and get cited answers from a local LLM. Semantic search, answer verification, Persian and English. 323 tests.</p>
+<p data-lang="fa">از مقاله‌های پژوهشی خودت سؤال بپرس و از یک LLM محلی جواب همراه با ارجاع بگیر. جست‌وجوی معنایی، راستی‌آزمایی پاسخ، فارسی و انگلیسی. ۳۲۳ تست.</p>
+<div class="tags">Python · Ollama · sentence-transformers · PySide6</div>
+</div>
+<div class="card">
+<h3><a href="https://github.com/kmrn68/Nonlinear-well-model">Nonlinear-well-model</a></h3>
+<p data-lang="en">Nonlinear modeling and stability analysis of oil and gas well systems in Python and CasADi.</p>
+<p data-lang="fa">مدل‌سازی غیرخطی و تحلیل پایداری سیستم‌های چاه نفت و گاز با پایتون و CasADi.</p>
+<div class="tags">Python · CasADi</div>
+</div>
+<div class="card">
+<h3><a href="https://github.com/kmrn68/SnakeAI">SnakeAI</a></h3>
+<p data-lang="en">A Q-learning agent that teaches itself Snake: average score about 76 versus 0.15 for random play.</p>
+<p data-lang="fa">یک عامل Q-learning که بازی مار را خودش یاد می‌گیرد: میانگین امتیاز حدود ۷۶، در برابر ۰٫۱۵ برای بازی تصادفی.</p>
+<div class="tags">Python · Pygame · Reinforcement learning</div>
+</div>
+</div>
+<h2><span data-lang="en">Toolbox</span><span data-lang="fa">ابزارها</span></h2>
+<p>Python, NumPy, pandas, scikit-learn, TensorFlow/Keras, CasADi, Streamlit, Ollama, sentence-transformers, PySide6, Pygame, Kotlin, Jetpack Compose</p>
+<footer>© Kamran Keshavarz</footer>
+</main>
+<script>
+(function(){
+var root=document.documentElement,btn=document.getElementById("toggle");
+function set(l){
+root.lang=l;root.dir=l==="fa"?"rtl":"ltr";
+btn.textContent=l==="fa"?"English":"فارسی";
+document.title=l==="fa"?"کامران کشاورز":"Kamran Keshavarz";
+try{localStorage.setItem("lang",l)}catch(e){}
+}
+var saved=null;try{saved=localStorage.getItem("lang")}catch(e){}
+if(saved==="fa")set("fa");
+btn.addEventListener("click",function(){set(root.lang==="fa"?"en":"fa")});
+})();
+</script>
+</body>
+</html>
